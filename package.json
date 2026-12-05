@@ -1,0 +1,18 @@
+{
+  "name": "krimi-werkstatt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vorschau": "vite-node --config vitest.config.ts werkzeug/vorschau.ts",
+    "pruefen": "tsc --noEmit && vitest run --reporter=verbose"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "5.9.3",
+    "vite-node": "3.2.4",
+    "vitest": "3.2.7"
+  }
+}

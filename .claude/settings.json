@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run vorschau)",
+      "Bash(npm run vorschau -- *)",
+      "Bash(npm run pruefen)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git pull)",
+      "Bash(git add -A)",
+      "Bash(git commit -m *)",
+      "Bash(git push)",
+      "Edit(konzept/**)",
+      "Edit(ideen/**)",
+      "Edit(inhalte/content.ts)"
+    ],
+    "deny": [
+      "Edit(src/**)",
+      "Edit(werkzeug/**)",
+      "Edit(katalog/**)",
+      "Edit(vorlagen/**)",
+      "Edit(rueckmeldung/**)",
+      "Edit(.claude/**)",
+      "Edit(package.json)",
+      "Edit(package-lock.json)",
+      "Edit(tsconfig.json)",
+      "Edit(vitest.config.ts)"
+    ]
+  }
+}
