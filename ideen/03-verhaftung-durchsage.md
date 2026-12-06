@@ -9,7 +9,7 @@ Wählt jemand nach der Lösung die Polizei, unterbricht eine Durchsage die Musik
 
 ## Was erleben die Spieler?
 
-Auf dem Tisch steht eine Musikbox, es läuft ganz normal Musik. Plötzlich bricht die Musik ab. Man hört Herrn Ferdinand schimpfen und einen Polizisten, der ihn festnimmt. Herr Ferdinand beschwert sich lautstark, dass das eine Frechheit ist. Danach läuft die Musik weiter, und ab jetzt redet im Chat und im Radio der Polizist statt Herrn Ferdinand.
+Auf dem Tisch steht eine Musikbox, es läuft ganz normal Musik. Plötzlich bricht die Musik ab. Man hört Herrn Ferdinand schimpfen und Kommissar Schnarch, den Polizisten, der ihn festnimmt. Herr Ferdinand beschwert sich lautstark, dass das eine Frechheit ist. Danach läuft die Musik weiter, und ab jetzt redet im Chat und im Radio Kommissar Schnarch statt Herrn Ferdinand.
 
 Verhaftet wird Herr Ferdinand **nicht für den Mord** (den Täter lost der Server aus, er kann auch jemand anderes sein), sondern zum Beispiel wegen **Bestechung**, weil er Schweigegeld angeboten hat.
 

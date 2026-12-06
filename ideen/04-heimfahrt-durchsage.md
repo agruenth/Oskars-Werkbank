@@ -30,6 +30,12 @@ Die Durchsage kommt erst nach dem Ende des Krimis und verrät nichts, was nicht 
 - Schweigegeld gewählt: Herr Ferdinand ist davongekommen.
 - Niemand hat gelöst: noch offen.
 
+**Was erzählt wird** (Oskars Entscheidung): erst etwas über Herrn Ferdinand, dann über die Katze des Grafen.
+- Polizei-Ende: Herr Ferdinand sitzt in Zelle 3 und hat den Wärtern schon 400 Chips beim Kartenspielen abgenommen. Und die Katze Pfennig hat das ganze Erbe bekommen und ist jetzt die reichste Katze Österreichs.
+- Schweigegeld-Ende: Herr Ferdinand ist davongekommen. Die Katze Pfennig hat das ganze Erbe bekommen, ist jetzt die reichste Katze Österreichs, und Herr Ferdinand ist ihr Butler.
+
+Das passt zum Testament (Idee 06): Der Graf wollte alles seiner Katze vererben.
+
 ## Krimi-Handwerk
 
 Spannungsbogen: ein Nachspann wie im Kino. Man lacht noch einmal gemeinsam über Herrn Ferdinand.

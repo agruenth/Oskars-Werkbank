@@ -13,26 +13,11 @@ Ein Gast findet einen Zettel. Darauf steht wie bisher ein Satz zum Krimi mit ein
 
 Der Krimi läuft über fünf Tage mit 5 Zetteln pro Tag (siehe `ideen/05-fuenf-tage.md`), also gibt es fünf Ketten.
 
-### Kette für den 29.12. (Anreise, ganz leicht)
+### Kette für den 29.12. (Anreise, leicht)
 
-Reihenfolge: Klo → Fußmatte → Garderobe → Steg → Spielzimmer. Die Reime sind Vorschläge von Claude, Oskar kann jeden ändern (am 06.12. witziger gemacht). Weil nicht alle gleichzeitig ankommen, startet diese Kette erst abends.
+Reihenfolge: Sauna → Kühlschrank → Gregs Tagebuch → Whirlpool → Briefkasten. Weil nicht alle gleichzeitig ankommen, startet diese Kette erst abends.
 
-**Reim zum Klo** (Versteck: in der Papprolle einer Ersatzrolle Klopapier, in einer Tüte)
-> Drückt die Blase, zwickt der Bauch? Dann renn aufs Klo, das hilft dir auch! Roll das Papier ein Stück zurück, doch wasch die Hände, dann hast du Glück.
-
-**Reim zur Fußmatte** (Versteck: unter der Fußmatte vor der Haustür, in einer Tüte)
-> Hier wischt jeder ab den Schuh, mit Matsch und Schnee und Kuhmist dazu. Heb die Fußmatte vor der Tür, doch riech nicht dran, ich kann nichts dafür!
-
-**Reim zur Garderobe** (Versteck: oben auf der Ablage der Garderobe)
-> An der Garderobe, oh wie fein, riecht's nach Socken und nach Schwein. Schau ganz oben auf die Ablage, dort liegt die Antwort auf die Frage.
-
-**Reim zum Steg** (Versteck: am ersten Pfosten an Land, nicht vorn am Wasser)
-> Raus zum Steg, doch fall nicht rein, sonst wirst du ein Eiszapfen sein! Gleich am Anfang, nah am Land, nimm den Zettel in die Hand.
-
-**Reim zum Spielzimmer** (Versteck: im Spielzimmer zwischen den Spielsachen)
-> Im Spielzimmer ist Chaos pur, Bausteine liegen auf dem Flur. Tritt nicht drauf, das tut so weh, zwischen Bär und Ball liegt der Zettel, juchhe!
-
-### Kette für den 30.12. (leicht)
+**Den ersten Reim jedes Tages sagt Herr Ferdinand im Chat** (Oskars Idee, gilt für alle fünf Tage): Wer mit ihm redet, dem sagt er irgendwann „Ach ja, übrigens …“ und dann den ersten Reim des Tages. Am 29.12. ist das der Reim zur Sauna. **Jeder Gast, der mit ihm redet, bekommt den Reim**, nicht nur der Erste (Oskars Entscheidung).
 
 **Reim zur Sauna** (Versteck: an der Fasssauna)
 > Wo's dampft und zischt und jeder schwitzt, und mancher Po verdächtig glitzt, wo heiße Ärsche auf Holz sich drängen, siehst du ein Zettelchen hängen!
@@ -56,7 +41,26 @@ Anmerkungen zu den Reimen:
 - „Ärsche“ bleibt so, das hat Oskar entschieden.
 - Die Länge passt (zwischen 20 und 220 Zeichen).
 
-**Die Reime werden jeden Tag schwerer** (Oskars Entscheidung): Am 29.12. sagen sie den Ort ganz direkt. Am 30.12. fast direkt. Am 31.12. beschreiben sie den Ort nur noch, ohne den Namen zu sagen. Am 1.1. sind es echte Rätsel, bei denen der Ort von sich selbst erzählt („Ich bin …“). Am 2.1. sind die Rätsel noch kniffliger.
+### Kette für den 30.12. (leicht)
+
+Reihenfolge: Klo → Fußmatte → Garderobe → Steg → Spielzimmer. Die Reime sind Vorschläge von Claude, Oskar kann jeden ändern (am 06.12. witziger gemacht).
+
+**Reim zum Klo** (Versteck: in der Papprolle einer Ersatzrolle Klopapier, in einer Tüte)
+> Drückt die Blase, zwickt der Bauch? Dann renn aufs Klo, das hilft dir auch! Roll das Papier ein Stück zurück, doch wasch die Hände, dann hast du Glück.
+
+**Reim zur Fußmatte** (Versteck: unter der Fußmatte vor der Haustür, in einer Tüte)
+> Hier wischt jeder ab den Schuh, mit Matsch und Schnee und Kuhmist dazu. Heb die Fußmatte vor der Tür, doch riech nicht dran, ich kann nichts dafür!
+
+**Reim zur Garderobe** (Versteck: oben auf der Ablage der Garderobe)
+> An der Garderobe, oh wie fein, riecht's nach Socken und nach Schwein. Schau ganz oben auf die Ablage, dort liegt die Antwort auf die Frage.
+
+**Reim zum Steg** (Versteck: am ersten Pfosten an Land, nicht vorn am Wasser)
+> Raus zum Steg, doch fall nicht rein, sonst wirst du ein Eiszapfen sein! Gleich am Anfang, nah am Land, nimm den Zettel in die Hand.
+
+**Reim zum Spielzimmer** (Versteck: im Spielzimmer zwischen den Spielsachen)
+> Im Spielzimmer ist Chaos pur, Bausteine liegen auf dem Flur. Tritt nicht drauf, das tut so weh, zwischen Bär und Ball liegt der Zettel, juchhe!
+
+**Die Reime werden jeden Tag schwerer** (Oskars Entscheidung): Am 29.12. und 30.12. sind sie leicht und sagen den Ort fast direkt (Oskar hat die beiden Ketten am 06.12. getauscht). Am 31.12. beschreiben sie den Ort nur noch, ohne den Namen zu sagen. Am 1.1. sind es echte Rätsel, bei denen der Ort von sich selbst erzählt („Ich bin …“). Am 2.1. sind die Rätsel noch kniffliger.
 
 ### Zweite Kette (für den 31.12.)
 
@@ -72,7 +76,7 @@ Reihenfolge: Raclette-Ofen → Spielekiste → Balkon → Kamin → Holzlager. D
 > Raus an die Luft, ein Stockwerk hoch, von hier siehst du das Feuerwerk doch! Lehn dich nicht übers Geländer hinaus, sonst fliegst du mit den Raketen raus!
 
 **Reim zum Kamin** (Versteck: neben dem Kamin, zum Beispiel unter dem Holzkorb, nie im Kamin selbst)
-> Draußen kalt, die Nase tropft, die Zehe friert, der Popo klopft? Wo das Feuer knackt und knistert, wird dir was ins Ohr geflüstert.
+> Draußen kalt, die Nase tropft, die Zehe friert, der Arsch klopft? Wo das Feuer knackt und knistert, wird dir was ins Ohr geflüstert.
 
 **Reim zum Holzlager** (Versteck: zwischen den Holzscheiten, in einer Tüte)
 > Der Kamin hat Hunger, frisst und frisst, schau nach, wo sein Futter ist! Zwischen Scheiten, Spinnen, Ast, findest du, was du gesucht hast.
@@ -94,7 +98,7 @@ Reihenfolge: Fotodrucker → Kaffeemaschine → großer Bildschirm → Weinkelle
 > Tief unten, wo es kühl und still, die Zeit ganz langsam reifen will, da liegen Schlafende im Staub, mit Korken statt mit Ohr, ganz taub. Geh nicht allein hinab, sonst machst du vor Angst schlapp!
 
 **Reim zum Sofa** (Versteck: unter einem Sofakissen im Wohnzimmer)
-> Ich hab vier Beine, lauf nie fort, bin aller Faulen Lieblingsort. Ich kenn jeden Pups, der hier geschah, heb, was mich weich macht, dann bist du nah.
+> Ich hab vier Beine, lauf nie fort, bin aller Faulen Lieblingsort. Ich kenn jeden Furz, der hier geschah, heb, was mich weich macht, dann bist du nah.
 
 ### Kette für den 2.1. (Abreise, superschwer)
 
@@ -117,7 +121,7 @@ Reihenfolge: Kofferraum → Kopfkissen → Blumentopf → Gefriertruhe → Jacke
 
 ## Wann und wie oft?
 
-Noch offen. Denkbar: eine Kette pro Tag, also 5 Zettel, die nacheinander zueinander führen. Der erste Reim des Tages kommt zum Beispiel morgens von Herrn Ferdinand auf dem großen Bildschirm oder hängt am Schwarzen Brett.
+Noch offen. Denkbar: eine Kette pro Tag, also 5 Zettel, die nacheinander zueinander führen. Eine Kette pro Tag, also 5 Zettel, die nacheinander zueinander führen. Den ersten Reim jedes Tages verrät Herr Ferdinand im Chat („Ach ja, übrigens …“).
 
 ## Was macht die App?
 
@@ -151,7 +155,7 @@ Faires Rätsel: Wer gut nachdenkt, findet das nächste Versteck. Spannung: Man w
 
 - Kann der Drucker einen zweiten Text (den Reim) auf den Zettel drucken?
 - Eine Kette pro Tag oder eine lange Kette über alle drei Tage?
-- Wie bekommen die Spieler den allerersten Reim?
+- Herr Ferdinand muss jeden Tag den ersten Reim kennen und ihn jedem Gast einmal nebenbei im Chat erwähnen. Geht das?
 - Gibt es im Haus schon ein „Gregs Tagebuch“, oder bringt jemand eins mit?
 - Hat das Haus einen Briefkasten, und kann man ihn ohne Schlüssel öffnen?
 - Was steht auf dem Zettel im Briefkasten: noch ein Reim, oder ist dort Schluss für den Tag?
