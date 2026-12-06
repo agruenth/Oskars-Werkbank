@@ -132,11 +132,11 @@ export const CLUE_SENTENCES = {
 
 /** Wie Herr Ferdinand auf dem großen Bildschirm einen gefundenen Zettel weitererzählt. Genau fünf. */
 export const REMARK_OPENINGS: readonly string[] = [
-  "Im Haus erzählt man sich:",
-  "Mir kam zu Ohren:",
-  "Unter uns gesagt:",
-  "Man munkelt:",
-  "Ganz im Vertrauen:",
+  "Pfennig hat mir zugeschnurrt:",
+  "Haltet euch fest:",
+  "Na servas, Neuigkeiten:",
+  "Psst, aber nicht weitersagen:",
+  "Ich sag's ja nur ungern, aber:",
 ];
 
 /**
