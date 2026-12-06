@@ -47,5 +47,4 @@ Hat ein Auto keine Verbindung zum Radio, kann man die Durchsage auch einfach üb
 ## Offene Fragen
 
 - Kann die App eine Durchsage aufs Handy schicken, die man im Auto abspielt?
-- Was genau erzählt die Nachgeschichte? (noch mit Oskar ausdenken)
 - Was erzählt sie, wenn niemand den Fall gelöst hat?

@@ -154,11 +154,10 @@ Faires Rätsel: Wer gut nachdenkt, findet das nächste Versteck. Spannung: Man w
 ## Offene Fragen
 
 - Kann der Drucker einen zweiten Text (den Reim) auf den Zettel drucken?
-- Eine Kette pro Tag oder eine lange Kette über alle drei Tage?
 - Herr Ferdinand muss jeden Tag den ersten Reim kennen und ihn jedem Gast einmal nebenbei im Chat erwähnen. Geht das?
 - Gibt es im Haus schon ein „Gregs Tagebuch“, oder bringt jemand eins mit?
 - Hat das Haus einen Briefkasten, und kann man ihn ohne Schlüssel öffnen?
-- Was steht auf dem Zettel im Briefkasten: noch ein Reim, oder ist dort Schluss für den Tag?
+- Was steht auf dem letzten Zettel jedes Tages statt eines Reims? (Im Probelauf: „Morgen geht es weiter.“)
 - Gibt es im Haus eine Kaffeemaschine?
 - Dürfen die Kinder allein in den Weinkeller, und ist er offen?
 - Welches Auto ist am 2.1. für den Kofferraum offen? Wessen Kopfkissen? Gibt es eine Gefriertruhe und Blumentöpfe?
