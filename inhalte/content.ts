@@ -127,16 +127,16 @@ export const CLUE_SENTENCES = {
   /** Die Zeit, am dritten Tag. {zeit} */
   isTime: "Die Taschenuhr des Hausherrn blieb {zeit} stehen. Da geschah es.",
   /** Die Wende am zweiten Tag: ein Fund, der auf Herrn Ferdinand zeigt. Muss zu FERDINAND.caught passen. */
-  ferdinandThere: "Am Tatort lag ein Manschettenknopf mit einem eingravierten F. Herr Ferdinand trägt genau solche.",
+  ferdinandThere: "Am Tatort lag ein goldener Casino-Chip, darauf eingraviert: Ferdinand. Solche Chips verteilt nur einer im Haus.",
 } as const;
 
 /** Wie Herr Ferdinand auf dem großen Bildschirm einen gefundenen Zettel weitererzählt. Genau fünf. */
 export const REMARK_OPENINGS: readonly string[] = [
-  "Im Haus erzählt man sich:",
-  "Mir kam zu Ohren:",
-  "Unter uns gesagt:",
-  "Man munkelt:",
-  "Ganz im Vertrauen:",
+  "Pfennig hat mir zugeschnurrt:",
+  "Haltet euch fest:",
+  "Na servas, Neuigkeiten:",
+  "Psst, aber nicht weitersagen:",
+  "Ich sag's ja nur ungern, aber:",
 ];
 
 /**
@@ -150,7 +150,7 @@ export const FERDINAND = {
     "Du bist in dem Fall hilfsbereit und eifrig, ganz der ergebene Diener, und ermunterst den Gast zum Suchen.",
   /** Die erste Frage nach dem Fund. */
   caught:
-    "Der Gast hat am Tatort einen Manschettenknopf mit einem F gefunden, und du trägst genau solche. Du bist ertappt: Du wirst nervös, beteuerst deine Unschuld mit großer Geste und behauptest, eine deiner zahlreichen Bekanntschaften könne bezeugen, dass du es nicht warst. Du gestehst nichts.",
+    "Der Gast hat am Tatort einen goldenen Casino-Chip mit deinem eingravierten Namen gefunden, und solche Chips verteilst nur du. Du bist ertappt: Du wirst nervös, beteuerst deine Unschuld mit großer Geste und behauptest, eine deiner zahlreichen Bekanntschaften könne bezeugen, dass du es nicht warst. Du gestehst nichts.",
   /** Die Frage danach: Er bietet Schweigegeld. {schweigegeld} */
   offer:
     "Du bietest dem Gast verklausuliert und mit Wiener Charme Schweigegeld an: {schweigegeld} Chips, wenn er den Fall löst und dich dabei aus der Sache heraushält. Auszahlen kannst du nichts; das entscheidet, wer den Fall löst.",
