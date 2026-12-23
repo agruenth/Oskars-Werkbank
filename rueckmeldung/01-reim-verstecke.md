@@ -18,6 +18,7 @@ Die Schnitzeljagd kommt. Jeder Zettel bekommt unter dem Satz und dem Code zusät
 | 31.12. | Raclette-Kiste | Am Raclette-Abend steht die Kiste neben dem heißen Gerät. | Nur, wenn die Kiste sicher weit weg vom Gerät steht und du den Zettel vor dem Essen wieder herausholst, falls ihn bis dahin niemand gefunden hat. Sonst nimm einen anderen Küchen-Ort. |
 | 1.1. | Weinkeller | Es gibt keinen Weinkeller, aber einen anderen Kellerraum. | Den Kellerraum nehmen und den Reim anpassen. „Geh nicht allein hinab“ passt sogar, denn Kinder gehen dort nur zu zweit hinunter. |
 | 1.1. | Kaffeemaschine | Die Maschine wird warm. | **Neben** der Maschine, nie darauf oder dahinter. |
+| 1.1. | großer Bildschirm, Fotodrucker | Beide werden warm, und dahinter liegen Kabel. | **Neben** dem Gerät, nie darauf oder dahinter. |
 
 Aus der superschweren Kette gehen **Gefriertruhe** (im Beutel) und **Blumentopf**. **Kopfkissen, Jackentasche und Kofferraum gehen nicht**, weil sie jemandem gehören. Dafür brauchst du neue Orte mit neuen superschweren Rätseln, gern im selben „Ich bin …“-Stil. Eine Kette hat weiter fünf Orte, also wirf am 1.1. zusammen, was du am besten findest.
 
@@ -33,7 +34,8 @@ Bleib bei den neuen Orten in dieser Grenze. Beim Steg gilt: nur an Land, so wie 
 - **Zweiter Text auf dem Zettel:** Ja.
 - **Erster Reim im Chat:** Ja. Jeder Gast hört ihn einmal am Tag. Nur Zettel-Wörter wie „Hinweis“ darf auch Herr Ferdinand nicht sagen.
 - **Kaffeemaschine, Gefriertruhe, Blumentöpfe, Bücherregal:** Gibt es alles.
-- **Buch und Plüschkatze:** Die besorgst du selbst.
+- **Gibt es Gregs Tagebuch im Haus?** Das wissen wir nicht. Bring selbst eins mit, genau wie die Plüschkatze.
+- **Briefkasten, Weinkeller, Kofferraum, Kopfkissen, Gefriertruhe, Blumentöpfe, Steg:** stehen oben in der Tabelle und im Absatz darunter.
 - **Letzter Zettel des Tages:** Statt eines Reims steht da „Morgen geht es weiter.“ Das passt. Auf den letzten Zettel am 1.1. darfst du einen eigenen Schluss-Satz schreiben.
 - **Jemand nimmt einen Zettel mit:** Darum steht auf jedem Zettel „Bitte liegen lassen“. Den Code tippt man ab, den Zettel lässt man liegen.
 

@@ -12,6 +12,12 @@ Die Katze als roter Faden ist super. Alle Wenden kommen. Nur die Miau-Durchsage 
 | 1.1. | Herr Ferdinand eine Stunde weg vom Bildschirm | **geht.** Sein Teil des großen Bildschirms zeigt eine Stunde lang nur „Bin gleich zurück.“ Fotos, Babycams und Wetten laufen weiter. Fragt ihn danach jemand im Chat, wo er war, ist er beleidigt, so wie du es geschrieben hast. |
 | 1.1. | Die Katze meldet sich (statt am 2.1.) | **geht anders.** Die Miau-Durchsage kommt am **1.1. am späten Nachmittag** über den Lautsprecher am Mac, als Hilfe vor dem Schluss um 22 Uhr. Sie verrät einen Reim. |
 
+## Zu deinen offenen Fragen
+
+- **Testament am Schwarzen Brett oder als Dokument?** Beides: kurz am Schwarzen Brett, und wenn du willst, zusätzlich lang auf dem Fotodrucker (siehe unten).
+- **Kann der große Bildschirm Herrn Ferdinand eine Stunde lang verstecken?** Ja, das baue ich ein.
+- **Wann kommt die Miau-Durchsage?** Nicht am 2.1., sondern am 1.1. am späten Nachmittag. Die genaue Uhrzeit legst du fest (Vorschlag: 17 Uhr).
+
 ## Was du festlegst
 
 - **Die Stunde:** Welche Stunde am 1.1. ist Herr Ferdinand weg? Mein Vorschlag ist von 15 bis 16 Uhr. Sie darf nicht in einer Mahlzeit liegen.

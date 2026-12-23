@@ -22,6 +22,12 @@ Sabotage darf den Krimi **bremsen, aber nie kaputt machen**:
 
 Innerhalb dieser Grenzen darfst du frech sein.
 
+## Zu deinen offenen Fragen
+
+- **Passen 200 Chips?** Ja. Es stimmt, dass ein Auftrag das Startgeld verdoppelt. Weil es ihn aber nur einmal pro Gast gibt, bleibt es bei deinen 200. Ablehnen soll sich lohnen.
+- **Wie merkt die App, dass ein Auftrag erledigt ist?** Es reicht, wenn der Gast es Herrn Ferdinand im Chat sagt. Niemand prüft nach, es ist Ehrensache.
+- **Kann man später noch aussteigen?** Ja, jederzeit. Dann gibt es keine Chips, und Herr Ferdinand ist noch beleidigter.
+
 ## Was du lieferst
 
 In `ideen/02-ferdinands-sabotage.md`:

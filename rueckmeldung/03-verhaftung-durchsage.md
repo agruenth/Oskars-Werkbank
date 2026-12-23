@@ -16,6 +16,11 @@ Die „Musikbox“ ist der **Lautsprecher am Mac**. Über ihn unterbricht das Ra
 - Als Text erscheint die Szene zusätzlich auf dem großen Bildschirm, für alle, die gerade nicht in der Nähe sind.
 - Kommissar Schnarch ersetzt Herrn Ferdinand danach wie bisher im Chat und im Radio. Seinen Namen übernehme ich.
 
+## Zu deinen offenen Fragen
+
+- **Gibt es eine Musikbox, über die der Mac abspielt?** Ja, der Lautsprecher am Mac. Über ihn läuft schon das Radio.
+- **Wie lang darf die Szene sein?** Höchstens eine Minute, so wie du es vorgeschlagen hast.
+
 ## Was du lieferst
 
 Zwei kurze Szenen als Drehbuch, also wer was sagt:

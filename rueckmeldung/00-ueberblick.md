@@ -6,6 +6,19 @@ Hallo Oskar,
 
 dein Konzept ist richtig gut: ein Hausherr, den man ein bisschen versteht, eine Katze als roter Faden, eine Wende pro Tag und freche Reime. Hier steht, was wir davon bis zur Fahrt bauen. Zu jeder Idee gibt es eine eigene Datei mit „geht“, „geht anders“ oder „geht nicht“.
 
+## Zu deinem Konzept
+
+Die Geschichte und die Figuren bleiben so: Graf Groschenfeld, seine Katze Pfennig, Herr Ferdinand und Kommissar Schnarch. Auch das Gefühl „gruselig und witzig“ passt.
+
+Ein paar Dinge in `konzept/konzept.md` stimmen nach dieser Rückmeldung nicht mehr. Bring sie bitte auf den neuen Stand:
+- Der Krimi läuft vom **29.12. abends bis 1.1. um 22 Uhr**, nicht fünf Tage (Idee 05).
+- Es gibt **15 Zettel zum Fall und 5 lockere Zettel** am 29.12., nicht 25.
+- Es gibt **vier Ketten**, keine am 2.1. Die superschweren Rätsel wandern in den 1.1. (Idee 01).
+- Die getauschten Verstecke (Idee 01).
+- Die Miau-Durchsage kommt am **1.1.**, und die Heimfahrt wird eine **Aufnahme in der App** (Ideen 06 und 04).
+
+Jede deiner offenen Fragen ist in der passenden Datei unter **„Zu deinen offenen Fragen“** beantwortet.
+
 ## Was sicher kommt
 
 | Idee | Urteil | Kurz |
@@ -46,8 +59,9 @@ dein Konzept ist richtig gut: ein Hausherr, den man ein bisschen versteht, eine 
 ## Was du jetzt tust
 
 1. Lies mit deinem Claude die Dateien `01` bis `06` hier im Ordner.
-2. Arbeite die Ideen aus, die „geht“ oder „geht anders“ sind. Was du dafür schreiben musst, steht in jeder Datei unter **„Was du lieferst“**.
-3. `npm run pruefen` muss grün sein. Dann commiten und auf deinen Branch pushen.
+2. Bring `konzept/konzept.md` auf den neuen Stand (siehe oben).
+3. Arbeite die Ideen aus, die „geht“ oder „geht anders“ sind. Was du dafür schreiben musst, steht in jeder Datei unter **„Was du lieferst“**.
+4. `npm run pruefen` muss grün sein. Dann commiten und auf deinen Branch pushen.
 
 **Abgabe: Sonntag, 27.12., um 18 Uhr.** Danach baue ich alles ein, teste es und drucke am 28.12.
 
