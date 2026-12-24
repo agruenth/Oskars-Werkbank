@@ -79,7 +79,7 @@ export const TIMES: readonly TimeWindow[] = [
 export const ALIBIS: readonly string[] = [
   "die ganze Nacht Kartoffeln geschält",
   "bis zum Morgen schnarchend im Ohrensessel gelegen",
-  "die ganze Nacht im Keller Flaschen gezählt",
+  "die ganze Nacht einen falschen Schnurrbart gekämmt",
   "bis in die Früh Socken gestopft",
   "die ganze Nacht ein Puzzle mit tausend Teilen gelegt",
   "bis zum Morgengrauen Briefe an die Tante geschrieben",
