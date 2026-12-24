@@ -1,47 +1,59 @@
-# Idee 05: Der Krimi über alle fünf Tage
+# Idee 05: Der Krimi startet schon am Anreisetag
 
-**Runde:** 1 (Konzept)
-**Einordnung:** neue Regel
+**Runde:** 3 (Ausarbeiten), nach Adrians Rückmeldung „geht anders“
+**Einordnung:** neue Regel · nur Inhalt
 
 ## In einem Satz
 
-Der Krimi läuft nicht nur an drei Tagen (30.12. bis 1.1.), sondern an allen fünf Tagen der Fahrt, vom 29.12. bis zum 2.1.
+Der Krimi läuft nicht nur an drei Tagen, sondern vom 29.12. abends bis zum 1.1. um 22 Uhr. Am 29.12. gibt es lockere Zettel, die die Geschichte erzählen. Am 2.1. wird gepackt.
 
 ## Was erleben die Spieler?
 
-Schon am Anreisetag geht es los, und auch am Abreisetag gibt es noch etwas zu finden. Die Zettel werden wie bisher jeden Tag deutlicher, und die Reime jeden Tag schwerer.
+Am Anreiseabend finden die Gäste die ersten Zettel. Sie erzählen vom Grafen und seiner Katze und bringen alle in Stimmung, sagen aber nichts über die Lösung. Ab dem 30.12. kommen wie bisher die Zettel zum Fall, jeden Tag deutlicher, und die Reime werden jeden Tag schwerer.
 
 ## Wann und wie oft?
 
-Jeden Tag vom 29.12. bis zum 2.1. **Weiter 5 Zettel pro Tag, also 25 Zettel** (Oskars Entscheidung). Dafür braucht es zwei neue Reim-Ketten für den 29.12. und den 2.1., also 10 neue Verstecke.
+| Tag | Was passiert |
+|---|---|
+| **29.12. ab abends** | 5 lockere Zettel mit Reim-Kette. Wer den Code eintippt, bekommt den Text als Notiz. |
+| **30.12.** | 5 Zettel zum Fall (ungenau) |
+| **31.12.** | 5 Zettel zum Fall (deutlich), mit dem Casino-Chip als Wende |
+| **1.1.** | 5 Zettel zum Fall (klar) |
+| **1.1. um 22 Uhr** | Letzte Chance zum Anklagen. Danach verrät Herr Ferdinand die Lösung. |
 
-Gut passt: Die Wende am 31.12. liegt genau in der Mitte der fünf Tage.
+Es bleiben also **15 Zettel zum Fall**, dazu kommen **5 lockere Zettel** am 29.12. Die Verstecke und Reime stehen in `ideen/01-reim-verstecke.md`.
+
+## Die lockeren Zettel am 29.12.
+
+Oskars Entscheidung am 24.12. Die Entwürfe hat Claude geschrieben, Oskar hat sie so angenommen. Sie stehen in der Reihenfolge der Kette. Jeder Text hat 20 bis 220 Zeichen, keiner enthält ein verbotenes Zettel-Wort. Keiner sagt etwas über einen Verdächtigen, ein Motiv, einen Ort oder eine Uhrzeit der Tat.
+
+1. **neben der Sauna:** Graf Groschenfeld war der geizigste Mann im ganzen Bayerischen Wald. Er hat sogar die Kerzen auf seinem Geburtstagskuchen jedes Jahr wiederverwendet.
+2. **Kühlschrank:** Silvester konnte der Graf nicht ausstehen. Jede Rakete, die in den Himmel zischte, war für ihn ein Euro, der verbrannte.
+3. **Gregs Tagebuch:** Der Graf hatte keine Freunde. Er redete nur mit seiner Katze Pfennig, jeden Abend, stundenlang. Sie hörte immer zu und widersprach nie.
+4. **Whirlpool:** Pfennig schleicht lautlos durch jedes Zimmer. Wer genau hinsieht, merkt: Sie beobachtet jeden Gast in diesem Haus.
+5. **Plüschkatze:** In einer Silvesternacht vor vielen Jahren kam der Graf in diesem Haus ums Leben. Seitdem sagt man: Nur die Katze weiß, was wirklich geschah.
 
 ## Was macht die App?
 
-Heute ist fest eingebaut: 15 Zettel, 5 pro Tag, an drei Tagen. Neu wäre eine Verteilung auf fünf Tage, entweder mit mehr Zetteln oder mit weniger pro Tag. Die Prüfung, dass der Fall erst mit allen Zetteln lösbar ist, müsste dazu passen.
+Die 15 Zettel zum Fall und die Prüfung, ob der Fall erst mit allen Zetteln lösbar ist, bleiben wie heute. Neu sind die 5 lockeren Zettel mit festem Text, die am 29.12. abends freigeschaltet werden, und die Auflösung durch Herrn Ferdinand am 1.1. nach 22 Uhr.
 
 ## Was muss jemand vor Ort tun?
 
-Mehr Verstecke vorbereiten, falls es mehr Zettel werden. Das muss weiter in eine halbe Stunde passen.
+Am 29.12. abends 5 Zettel mehr verstecken. Das muss weiter in eine halbe Stunde passen.
 
 ## Wie bleibt es fair und lösbar?
 
-- Am Anreisetag kommen nicht alle gleichzeitig an. Die Zettel vom 29.12. sollten daher erst abends freigegeben werden, damit niemand im Nachteil ist.
-- Am Abreisetag wird gepackt und gefahren. Wer den Täter finden will, muss vor der Abfahrt anklagen können.
+- Am Anreisetag kommen nicht alle gleichzeitig an. Darum starten die lockeren Zettel erst abends, und sie verraten nichts zum Fall. Wer später kommt, verpasst nichts Wichtiges.
+- Die lockeren Zettel behaupten nichts über die Tat, deshalb können sie den Zetteln zum Fall nicht widersprechen.
 
 ## Krimi-Handwerk
 
-Spannungsbogen über fünf Tage: Anfang am 29.12., Wende in der Mitte am 31.12., Auflösung am 2.1. Danach die Durchsage auf der Heimfahrt (Idee 04).
-
-Achtung: Der Krimi soll die Fahrt nicht beherrschen. Fünf Tage heißt nicht mehr Pflichttermine.
+Spannungsbogen: Am 29.12. lernt man die Figuren kennen, am 30.12. kommen die ersten Fragen, am 31.12. die Wende, am 1.1. die Auflösung. Danach kommt der Nachspann auf der Heimfahrt (Idee 04). Der Krimi beherrscht die Fahrt nicht: Am 29.12. gibt es nur eine kleine Schnitzeljagd zum Reinkommen.
 
 ## Was, wenn es nicht klappt?
 
-Löst bis zur Abfahrt niemand den Fall, braucht es einen Plan, zum Beispiel eine letzte Chance im Auto oder die Auflösung in der Durchsage auf der Heimfahrt.
+Löst bis zum 1.1. um 22 Uhr niemand den Fall, verrät Herr Ferdinand die Lösung, und auf der Heimfahrt gibt es den Nachspann „ungelöst“ (Idee 04).
 
 ## Offene Fragen
 
-- Kann die App 25 Zettel statt 15? Was steht auf den 10 zusätzlichen Zetteln, ohne dass der Fall zu früh lösbar wird?
-- Bis wann am 2.1. darf man anklagen?
-- Was passiert, wenn bis zur Abfahrt niemand den Fall gelöst hat?
+Die Fragen aus Runde 1 hat Adrian in `rueckmeldung/05-fuenf-tage.md` beantwortet: 15 Zettel zum Fall plus 5 lockere, anklagen bis zum 1.1. um 22 Uhr, und danach verrät Herr Ferdinand die Lösung.

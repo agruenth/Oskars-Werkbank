@@ -28,16 +28,35 @@ Heute geht Herr Ferdinand nach der Bestechung in „feindselig“ über und blei
 
 Nichts.
 
+## Wie Herr Ferdinand sich benimmt
+
+Das sind Beschreibungen, keine fertigen Sätze. Die Sätze spricht das Modell (Oskars Entscheidungen am 24.12.). Immer mit Wiener Schmäh, und immer gilt: Er gesteht nichts, er weiß die Lösung nicht und er erfindet nichts über den Täter, das Motiv, den Ort oder die Zeit. Den Auftrag eines Gastes verrät er niemand anderem.
+
+- **Wenn er den Auftrag gibt:** dramatisch beleidigt und geheimnisvoll zugleich. Erst jammert er, wie undankbar alle sind, wo er doch so großzügig war. Dann senkt er die Stimme, tut wie ein Spion („Das bleibt unter uns“) und rückt mit dem Auftrag heraus, als täte er dem Gast einen riesigen Gefallen. Er sagt, wen der Gast ausbremsen soll.
+- **Wenn jemand den Auftrag erledigt hat:** Er zahlt die 200 Chips, tut aber so, als wäre das selbstverständlich. Mit Lob ist er geizig, mehr als ein knappes „Na also“ gibt es nicht.
+- **Wenn jemand aussteigt:** Er tut so, als wäre es ihm völlig egal, aber man merkt deutlich, dass er gekränkt ist, zum Beispiel an spitzen Bemerkungen oder daran, dass er betont gleichgültig tut.
+
 ## Wie bleibt es fair und lösbar?
 
 Sabotage darf das Spiel nur bremsen, nie kaputt machen. Deshalb gehen diese Aufträge **nicht**:
 - Zettel wegnehmen, kaputt machen oder woanders hinlegen: Dann kommt niemand mehr weiter, und keiner kann den Täter finden.
 - Falsche Zettel oder Lügen verbreiten: Dann widersprechen sich die Sätze und der Krimi wird unlösbar.
 
-Der Auftrag (Oskars Entscheidung):
-- **Jemanden 30 Minuten vom Suchen ablenken**, zum Beispiel mit einem Brettspiel, einer Runde im Casino oder im Whirlpool. Herr Ferdinand sagt, wen.
+Außerdem gilt (Adrian, 23.12.): nichts Gefährliches, nichts während der Ruhezeiten (Essen, 31.12. ab 23 Uhr bis zum Neujahrsfrühstück, Programmpunkt auf dem großen Bildschirm) und nichts, was einen echten Gast bloßstellt.
 
-Weitere Aufträge sind noch offen.
+## Die Aufträge
+
+Herr Ferdinand gibt jedem Gast **einen** davon und sagt dabei, **wen** der Gast ausbremsen soll. Die Reihenfolge ist Oskars Lieblings-Reihenfolge (23.12.).
+
+1. **Tanz-Wettbewerb:** Fordere jemanden zu einem Tanz-Wettbewerb zum Radio heraus.
+2. **Puzzle:** Fang mit jemandem ein Puzzle an.
+3. **Whirlpool:** Überrede jemanden zu einer Runde im Whirlpool.
+4. **Brettspiel:** Verwickle jemanden in ein Brettspiel, und zwar bis es zu Ende ist.
+5. **Witze:** Erzähl jemandem 10 Minuten lang Witze, ohne Pause.
+6. **Küche:** Wirb jemanden zum Kochen, Backen oder Tischdecken ab.
+7. **Schneeballschlacht:** Fordere jemanden zu einer Schneeballschlacht heraus. (Nur wenn Schnee liegt. Sonst gibt Herr Ferdinand einen anderen Auftrag.)
+8. **Casino:** Lock jemanden ins Casino, mindestens 3 Runden lang.
+9. **Ablenken:** Lenk jemanden 30 Minuten vom Suchen ab, egal wie. (Oskars erster Auftrag.)
 
 ## Krimi-Handwerk
 
@@ -49,6 +68,4 @@ Erledigt jemand einen Auftrag nicht, bekommt er keine Chips und Herr Ferdinand i
 
 ## Offene Fragen
 
-- Oskars Vorschlag: **200 Chips pro Auftrag**, weil Herr Ferdinand verzweifelt ist. Das ist mehr als das Schweigegeld (170), Ablehnen lohnt sich also. Passt das zum Rest der Chips in der App? Laut Katalog startet jeder Gast mit 200 Chips, ein Auftrag würde das Geld also verdoppeln.
-- Wie merkt die App, dass ein Auftrag erledigt ist? Reicht es, wenn der Gast es sagt?
-- Kann man später noch Nein sagen und aussteigen?
+Alle Fragen aus Runde 1 hat Adrian in `rueckmeldung/02-ferdinands-sabotage.md` beantwortet: 200 Chips passen, weil es nur einen Auftrag pro Gast gibt. Ob ein Auftrag erledigt ist, sagt der Gast Herrn Ferdinand im Chat, das ist Ehrensache. Aussteigen geht jederzeit, dann gibt es keine Chips.

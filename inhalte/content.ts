@@ -58,7 +58,7 @@ export const MOTIVES: readonly Motive[] = [
 
 /** Wo es geschah. Mindestens zwei drinnen und zwei draußen. */
 export const PLACES: readonly Place[] = [
-  { id: "weinkeller", at: "im Weinkeller", outside: false },
+  { id: "weinkeller", at: "im Kellerraum", outside: false },
   { id: "bibliothek", at: "vor dem Bücherregal", outside: false },
   { id: "spielzimmer", at: "im Spielzimmer", outside: false },
   { id: "whirlpool", at: "am Whirlpool", outside: true },
